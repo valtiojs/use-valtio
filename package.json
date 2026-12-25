@@ -85,6 +85,6 @@
   },
   "peerDependencies": {
     "react": ">=18.0.0",
-    "valtio": ">=2.0.0-rc.0"
+    "valtio": "^2.0.0-rc.0"
   }
 }
